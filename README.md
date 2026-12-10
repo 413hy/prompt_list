@@ -1352,7 +1352,6 @@ E0平面；E1轻微凸起；E2独立表面；E3菜单/Popover；E4弹窗/抽屉�
   --shadow-4: 0 2px 6px rgb(var(--shadow-rgb) / .08), 0 12px 24px -6px rgb(var(--shadow-rgb) / .12), 0 24px 48px -12px rgb(var(--shadow-rgb) / .10);
   --shadow-5: 0 4px 8px rgb(var(--shadow-rgb) / .08), 0 20px 40px -8px rgb(var(--shadow-rgb) / .14), 0 40px 80px -16px rgb(var(--shadow-rgb) / .12);
 }
-```
 
 需要参数化扩展时，以 h>0 表示视觉高度，三层的(y偏移,模糊,扩散)可分别取：
 接触(.25h,.5h,0)、主光(h,2h,-.5h)、环境(2h,4h,-h)。
