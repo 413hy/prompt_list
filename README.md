@@ -1310,7 +1310,7 @@ Tokens 按需覆盖 Color、Typography、Spacing、Sizing、Radius、Border、Sh
   --shadow-4: 0 2px 6px rgb(var(--shadow-rgb) / .08), 0 12px 24px -6px rgb(var(--shadow-rgb) / .12), 0 24px 48px -12px rgb(var(--shadow-rgb) / .10);
   --shadow-5: 0 4px 8px rgb(var(--shadow-rgb) / .08), 0 20px 40px -8px rgb(var(--shadow-rgb) / .14), 0 40px 80px -16px rgb(var(--shadow-rgb) / .12);
 }
-```
+
 
 更多层级可用高度 h 生成，三层 `(Y, blur, spread)` 分别为 `(.25h,.5h,0)`、`(h,2h,-.5h)`、`(2h,4h,-h)`，色彩与透明度另行校准；这是可调整视觉基线，不是物理定律，可研究采用验证后的更优算法。优先构建或主题初始化生成，避免高频计算。暗色结合表面明度、边缘与细边框；扁平设计可不加阴影，以留白、边框和色差表达层级。
 
@@ -1340,7 +1340,7 @@ Tokens 按需覆盖 Color、Typography、Spacing、Sizing、Radius、Border、Sh
   --loading-flash-threshold: 260ms; --loading-text-fade: 160ms;
   --loading-media-reveal: 400ms; --loading-skeleton-cycle: 1400ms;
 }
-```
+
 
 ## 10. 高级设计能力库（MAY；选用后满足对应约束）
 
